@@ -1,12 +1,13 @@
 {
   "_comment": "Baseline per il controllo automatico giornaliero nuovi/riattivati immobili. Aggiornato dallo scheduled task — non modificare a mano.",
-  "ultimo_controllo": "2026-12-10",
+  "ultimo_controllo": "2026-12-11",
   "_nota_23nov2026": "cerca_immobili con testo vuoto risponde al massimo 30 risultati: tronca silenziosamente l'elenco e non mostrava i ref dal 39 in su. Scoperto e completato oggi (0039-0055) interrogando i ref uno per uno; nessuno di questi è un annuncio nuovo di oggi, erano solo mancanti dal file. Da tenere a mente nei controlli futuri finché il limite dello strumento non si risolve.",
   "_nota_29nov2026": "Ref.0056 (Via San Marco, trovato nuovo il 27/11) oggi non risulta più nel gestionale, nemmeno come archiviato: sembra rimosso del tutto, non solo venduto/archiviato. Tolto dalla baseline; se il ref tornasse verrebbe segnalato di nuovo come NUOVO, che è corretto in questo caso.",
   "_nota_03dic2026": "Ref.0056 (Via San Marco) è effettivamente tornato oggi, risultando di nuovo NUOVO come previsto dalla nota del 29/11: segnalato a Enzo e rimesso in baseline.",
   "_nota_05dic2026": "Ref.0056 oggi è di nuovo sparito del tutto dal gestionale (stesso comportamento del 29/11). Tolto di nuovo dalla baseline: se tornasse verrebbe risegnalato come NUOVO, corretto in questo caso. Non segnalato a Enzo perché una sparizione non è un evento da notificare in questa routine (non è un nuovo/riattivato).",
   "_nota_08dic2026": "Ref.0056 (Via San Marco, proprietaria LANDI ANNA) tornato di nuovo oggi: terza comparsa dopo le sparizioni del 29/11 e del 05/12. Segnalato a Enzo come NUOVO e rimesso in baseline.",
   "_nota_10dic2026": "Ref.0056 sparito di nuovo (quarta volta: 29/11, 05/12, 08/12, 10/12). Tolto dalla baseline come le altre volte; non segnalato a Enzo perché una sparizione non è un evento da notificare qui. Pattern ormai ricorrente: vale la pena chiedere a Enzo se sa perché questo ref continua ad apparire e sparire.",
+  "_nota_11dic2026": "Ref.0056 tornato visibile oggi (quinta comparsa), ma stavolta con stato 'archiviato', non 'attivo' come le volte precedenti. Rimesso in baseline così com'è, ma NON segnalato a Enzo come NUOVO: essendo archiviato non è pronto per Reel/Caroselli, e la richiesta di foto non avrebbe senso in questo stato. Se in un prossimo controllo passasse ad 'attivo' scatterebbe RIATTIVATO e verrebbe segnalato normalmente.",
   "immobili": {
     "0001": "venduto",
     "0003": "venduto",
@@ -52,6 +53,7 @@
     "0052": "attivo",
     "0053": "attivo",
     "0054": "proposta",
-    "0055": "proposta"
+    "0055": "proposta",
+    "0056": "archiviato"
   }
 }
